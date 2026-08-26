@@ -1,0 +1,2030 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>
+Pastelaria Jacaré Linha Verde
+</title>
+
+
+<style>
+
+/* =========================
+   CONFIGURAÇÕES
+========================= */
+
+:root{
+
+    --orange:#e6570a;
+    --yellow:#eba914;
+    --dark:#211d19;
+    --muted:#70757a;
+    --green:#25d366;
+    --line:#ececec;
+    --cream:#fffaf2;
+
+}
+
+
+*{
+    box-sizing:border-box;
+}
+
+
+body{
+
+    margin:0;
+
+    font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+    background:#fff;
+
+    color:#211d19;
+
+}
+
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+
+.container{
+
+    width:
+    min(
+        1140px,
+        calc(100% - 32px)
+    );
+
+    margin:auto;
+
+}
+
+
+/* =========================
+   BARRA SUPERIOR
+========================= */
+
+.top{
+
+    height:6px;
+
+    background:
+    linear-gradient(
+        90deg,
+        var(--orange),
+        var(--yellow)
+    );
+
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+.nav{
+
+    height:68px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    background:white;
+
+}
+
+
+.logo{
+
+    font-size:20px;
+
+    font-weight:800;
+
+}
+
+
+.logo span{
+
+    color:var(--orange);
+
+}
+
+
+.nav-right{
+
+    display:flex;
+
+    gap:18px;
+
+    align-items:center;
+
+    font-size:14px;
+
+}
+
+
+.badge{
+
+    background:#f7f7f7;
+
+    padding:9px 13px;
+
+    border-radius:20px;
+
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #211d19,
+        #3b2b1e
+    );
+
+    color:white;
+
+    padding:
+    40px 0
+    34px;
+
+}
+
+
+.hero-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    1.4fr
+    .8fr;
+
+    gap:28px;
+
+    align-items:center;
+
+}
+
+
+.eyebrow{
+
+    color:#ffc84a;
+
+    font-weight:700;
+
+    letter-spacing:.08em;
+
+    text-transform:uppercase;
+
+    font-size:12px;
+
+}
+
+
+.hero h1{
+
+    font-size:38px;
+
+    margin:
+    8px 0
+    10px;
+
+}
+
+
+.hero p{
+
+    color:#ddd;
+
+    max-width:650px;
+
+    margin:
+    0 0
+    18px;
+
+    line-height:1.55;
+
+}
+
+
+.info{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+}
+
+
+.info span{
+
+    background:
+    rgba(
+        255,
+        255,
+        255,
+        .10
+    );
+
+    border:
+    1px solid
+    rgba(
+        255,
+        255,
+        255,
+        .12
+    );
+
+    padding:
+    8px
+    11px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+}
+
+
+.hero-card{
+
+    background:white;
+
+    color:#211d19;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    box-shadow:
+    0 18px
+    40px
+    rgba(
+        0,
+        0,
+        0,
+        .25
+    );
+
+}
+
+
+.hero-card .rating{
+
+    font-size:25px;
+
+    font-weight:800;
+
+}
+
+
+.stars{
+
+    color:#f4b400;
+
+}
+
+
+.hero-card small{
+
+    display:block;
+
+    color:var(--muted);
+
+    margin-top:5px;
+
+}
+
+
+/* =========================
+   BUSCA
+========================= */
+
+.searchbar{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:10;
+
+    background:white;
+
+    border-bottom:
+    1px solid
+    var(--line);
+
+    padding:
+    12px 0;
+
+}
+
+
+.search{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+
+.search input{
+
+    flex:1;
+
+    padding:
+    13px
+    15px;
+
+    border:
+    1px solid
+    #ddd;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    outline:none;
+
+}
+
+
+.search input:focus{
+
+    border-color:
+    var(--orange);
+
+}
+
+
+.search button{
+
+    border:0;
+
+    cursor:pointer;
+
+}
+
+
+/* =========================
+   CATEGORIAS
+========================= */
+
+.tabs{
+
+    display:flex;
+
+    gap:8px;
+
+    overflow:auto;
+
+    padding-top:10px;
+
+}
+
+
+.tabs button{
+
+    border:0;
+
+    background:#f5f5f5;
+
+    padding:
+    9px
+    14px;
+
+    border-radius:20px;
+
+    white-space:nowrap;
+
+    cursor:pointer;
+
+}
+
+
+.tabs button.active{
+
+    background:
+    var(--orange);
+
+    color:white;
+
+}
+
+
+/* =========================
+   CARDÁPIO
+========================= */
+
+.section{
+
+    padding:
+    28px 0;
+
+}
+
+
+.section h2{
+
+    margin:
+    0 0
+    5px;
+
+    font-size:25px;
+
+}
+
+
+.section-sub{
+
+    color:var(--muted);
+
+    margin:
+    0 0
+    18px;
+
+}
+
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+        2,
+        1fr
+    );
+
+    gap:14px;
+
+}
+
+
+/* =========================
+   PRODUTO
+========================= */
+
+.card{
+
+    display:grid;
+
+    grid-template-columns:
+    125px
+    1fr;
+
+    min-height:145px;
+
+    border:
+    1px solid
+    var(--line);
+
+    border-radius:14px;
+
+    overflow:hidden;
+
+    background:white;
+
+    transition:.18s;
+
+    box-shadow:
+    0 2px
+    8px
+    rgba(
+        0,
+        0,
+        0,
+        .03
+    );
+
+}
+
+
+.card:hover{
+
+    transform:
+    translateY(-2px);
+
+    box-shadow:
+    0 8px
+    24px
+    rgba(
+        0,
+        0,
+        0,
+        .08
+    );
+
+}
+
+
+.card img{
+
+    width:125px;
+
+    height:100%;
+
+    min-height:145px;
+
+    object-fit:cover;
+
+}
+
+
+.card-body{
+
+    padding:14px;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+.card h3{
+
+    font-size:17px;
+
+    margin:
+    0 0
+    6px;
+
+}
+
+
+.desc{
+
+    font-size:13px;
+
+    color:var(--muted);
+
+    line-height:1.4;
+
+    flex:1;
+
+}
+
+
+.price{
+
+    font-size:17px;
+
+    font-weight:800;
+
+    margin-top:9px;
+
+}
+
+
+.add{
+
+    align-self:flex-end;
+
+    margin-top:8px;
+
+    border:0;
+
+    background:
+    var(--orange);
+
+    color:white;
+
+    border-radius:9px;
+
+    padding:
+    7px
+    12px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+}
+
+
+.add:hover{
+
+    background:#c94806;
+
+}
+
+
+/* =========================
+   CARRINHO
+========================= */
+
+.cart{
+
+    position:fixed;
+
+    right:20px;
+
+    bottom:78px;
+
+    width:330px;
+
+    background:white;
+
+    border:
+    1px solid
+    var(--line);
+
+    border-radius:16px;
+
+    box-shadow:
+    0 14px
+    40px
+    rgba(
+        0,
+        0,
+        0,
+        .18
+    );
+
+    padding:16px;
+
+    display:none;
+
+    z-index:19;
+
+}
+
+
+.cart.show{
+
+    display:block;
+
+}
+
+
+.cart h3{
+
+    margin:
+    0 0
+    10px;
+
+}
+
+
+.cart-items{
+
+    max-height:220px;
+
+    overflow:auto;
+
+}
+
+
+.cart-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:8px;
+
+    padding:8px 0;
+
+    border-bottom:
+    1px solid
+    #eee;
+
+    font-size:13px;
+
+}
+
+
+.cart-total{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    font-weight:800;
+
+    margin:
+    14px 0;
+
+}
+
+
+.checkout{
+
+    width:100%;
+
+    border:0;
+
+    background:
+    var(--green);
+
+    color:white;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    font-weight:800;
+
+    cursor:pointer;
+
+}
+
+
+/* =========================
+   WHATSAPP
+========================= */
+
+.wa{
+
+    position:fixed;
+
+    right:20px;
+
+    bottom:20px;
+
+    background:
+    var(--green);
+
+    color:white;
+
+    border-radius:50px;
+
+    padding:
+    14px
+    18px;
+
+    font-weight:800;
+
+    box-shadow:
+    0 10px
+    25px
+    rgba(
+        0,
+        0,
+        0,
+        .22
+    );
+
+    z-index:20;
+
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+.footer{
+
+    background:
+    #211d19;
+
+    color:#ddd;
+
+    margin-top:20px;
+
+    padding:
+    28px 0;
+
+}
+
+
+.footer strong{
+
+    color:white;
+
+}
+
+
+.footer-grid{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media(
+    max-width:800px
+){
+
+    .hero-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .hero h1{
+
+        font-size:31px;
+
+    }
+
+
+    .grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .card{
+
+        grid-template-columns:
+        110px
+        1fr;
+
+    }
+
+
+    .card img{
+
+        width:110px;
+
+    }
+
+
+    .cart{
+
+        left:12px;
+
+        right:12px;
+
+        width:auto;
+
+    }
+
+
+    .wa{
+
+        right:15px;
+
+        bottom:15px;
+
+        padding:
+        12px
+        15px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     TOPO
+========================= -->
+
+<div class="top"></div>
+
+
+<!-- =========================
+     NAV
+========================= -->
+
+<nav class="nav container">
+
+    <div class="logo">
+
+        Pastelaria
+        <span>Jacaré</span>
+
+    </div>
+
+
+    <div class="nav-right">
+
+        <span class="badge">
+
+            📍 Pinheirinho
+
+        </span>
+
+
+        <span>
+
+            🛒
+
+            <b id="count">
+                0
+            </b>
+
+        </span>
+
+    </div>
+
+</nav>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<header class="hero">
+
+    <div class="container hero-grid">
+
+
+        <div>
+
+            <div class="eyebrow">
+
+                Pastelaria brasileira • Curitiba
+
+            </div>
+
+
+            <h1>
+
+                Pastelaria Jacaré
+                Linha Verde
+
+            </h1>
+
+
+            <p>
+
+                Pastéis crocantes,
+                porções caprichadas,
+                lanches e bebidas
+                para matar a fome.
+                Peça pelo WhatsApp.
+
+            </p>
+
+
+            <div class="info">
+
+                <span>
+
+                    ⭐ 4,9
+                    (118 avaliações)
+
+                </span>
+
+
+                <span>
+
+                    🕐 11h às 21h30
+
+                </span>
+
+
+                <span>
+
+                    🚚 Delivery
+
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-card">
+
+            <div class="rating">
+
+                <span class="stars">
+
+                    ★★★★★
+
+                </span>
+
+                4,9
+
+            </div>
+
+
+            <small>
+
+                118 avaliações
+                • Rua Ipiranga,
+                960 — Loja 36
+
+            </small>
+
+
+            <div
+                style="
+                margin-top:14px;
+                font-size:13px;
+                "
+            >
+
+                Pedido rápido
+                pelo WhatsApp
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     BUSCA
+========================= -->
+
+<div class="searchbar">
+
+    <div class="container">
+
+
+        <div class="search">
+
+            <input
+                id="search"
+                type="text"
+                placeholder="🔎 Buscar no cardápio..."
+            >
+
+
+            <button
+                class="badge"
+                onclick="toggleCart()"
+            >
+
+                🛒 Carrinho
+
+            </button>
+
+        </div>
+
+
+        <div class="tabs">
+
+
+            <button
+                class="active"
+                onclick="
+                filterCat(
+                    'all',
+                    this
+                )
+                "
+            >
+
+                Todos
+
+            </button>
+
+
+            <button
+                onclick="
+                filterCat(
+                    'pastel',
+                    this
+                )
+                "
+            >
+
+                Pastéis
+
+            </button>
+
+
+            <button
+                onclick="
+                filterCat(
+                    'lanche',
+                    this
+                )
+                "
+            >
+
+                Lanches
+
+            </button>
+
+
+            <button
+                onclick="
+                filterCat(
+                    'porcao',
+                    this
+                )
+                "
+            >
+
+                Porções
+
+            </button>
+
+
+            <button
+                onclick="
+                filterCat(
+                    'bebida',
+                    this
+                )
+                "
+            >
+
+                Bebidas
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     PRODUTOS
+========================= -->
+
+<main class="container">
+
+
+    <section class="section">
+
+
+        <h2>
+
+            🔥 Mais pedidos
+
+        </h2>
+
+
+        <p class="section-sub">
+
+            Os favoritos da casa
+
+        </p>
+
+
+        <div
+            class="grid"
+            id="grid"
+        ></div>
+
+
+    </section>
+
+
+</main>
+
+
+<!-- =========================
+     CARRINHO
+========================= -->
+
+<div
+    class="cart"
+    id="cart"
+>
+
+
+    <h3>
+
+        Seu pedido
+
+    </h3>
+
+
+    <div
+        class="cart-items"
+        id="cartItems"
+    ></div>
+
+
+    <div class="cart-total">
+
+
+        <span>
+
+            Total
+
+        </span>
+
+
+        <span id="total">
+
+            R$ 0,00
+
+        </span>
+
+
+    </div>
+
+
+    <button
+        class="checkout"
+        onclick="checkout()"
+    >
+
+        Enviar pedido
+        pelo WhatsApp
+
+    </button>
+
+
+</div>
+
+
+<!-- =========================
+     BOTÃO WHATSAPP
+========================= -->
+
+<a
+    class="wa"
+    href="https://wa.me/5541984547718"
+    target="_blank"
+>
+
+    💬 Pedir no WhatsApp
+
+</a>
+
+
+<!-- =========================
+     RODAPÉ
+========================= -->
+
+<footer class="footer">
+
+
+    <div
+        class="
+        container
+        footer-grid
+        "
+    >
+
+
+        <div>
+
+            <strong>
+
+                Pastelaria Jacaré
+                Linha Verde
+
+            </strong>
+
+
+            <br>
+
+
+            Rua Ipiranga,
+            960, Loja 36 —
+            Pinheirinho,
+            Curitiba
+
+        </div>
+
+
+        <div>
+
+            📱
+            (41) 98454-7718
+
+
+            <br>
+
+
+            ⭐ 4,9/5
+            • 118 avaliações
+
+        </div>
+
+
+    </div>
+
+
+</footer>
+
+
+<script>
+
+/* =========================
+   IMAGENS
+========================= */
+
+const img = [
+
+"https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1562440499-64c9a111f713?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1629203851122-3726ecdf080e?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1581006852262-e4307cf6283a?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1629203851122-3726ecdf080e?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1629203851122-3726ecdf080e?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=600&q=85",
+
+"https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=85"
+
+];
+
+
+/* =========================
+   PRODUTOS
+========================= */
+
+const products = [
+
+[
+"pastel",
+"Pastel de Carne",
+"Carne temperada, cebola e azeitona.",
+12.90
+],
+
+[
+"pastel",
+"Pastel de Queijo",
+"Queijo muçarela derretido e orégano.",
+11.90
+],
+
+[
+"pastel",
+"Pastel de Frango com Catupiry",
+"Frango desfiado, catupiry e temperos.",
+13.90
+],
+
+[
+"pastel",
+"Pastel de Pizza",
+"Muçarela, presunto, tomate e orégano.",
+13.50
+],
+
+[
+"pastel",
+"Pastel de Calabresa",
+"Calabresa, muçarela e cebola.",
+13.90
+],
+
+[
+"pastel",
+"Pastel de Carne com Queijo",
+"Carne temperada e muçarela.",
+14.50
+],
+
+[
+"pastel",
+"Pastel de Palmito",
+"Palmito cremoso, milho e ervas.",
+13.50
+],
+
+[
+"pastel",
+"Pastel de Bacon com Queijo",
+"Bacon crocante e muçarela.",
+14.90
+],
+
+[
+"pastel",
+"Pastel de Chocolate",
+"Chocolate cremoso e açúcar.",
+12.50
+],
+
+[
+"pastel",
+"Pastel Romeu e Julieta",
+"Goiabada cremosa e queijo.",
+12.50
+],
+
+
+/* LANCHES */
+
+[
+"lanche",
+"X-Burger Jacaré",
+"Hambúrguer, queijo, alface, tomate e molho especial.",
+18.90
+],
+
+[
+"lanche",
+"X-Salada",
+"Hambúrguer, queijo, alface, tomate e maionese.",
+20.90
+],
+
+[
+"lanche",
+"X-Bacon",
+"Hambúrguer, queijo, bacon e molho da casa.",
+23.90
+],
+
+[
+"lanche",
+"X-Frango",
+"Frango grelhado, queijo, alface e maionese.",
+21.90
+],
+
+[
+"lanche",
+"Misto Quente",
+"Presunto e queijo na chapa.",
+12.90
+],
+
+
+/* PORÇÕES */
+
+[
+"porcao",
+"Batata Frita P",
+"Batata crocante com molho especial.",
+15.90
+],
+
+[
+"porcao",
+"Batata com Cheddar e Bacon",
+"Batata frita, cheddar cremoso e bacon.",
+24.90
+],
+
+[
+"porcao",
+"Nuggets",
+"10 unidades crocantes com molho.",
+19.90
+],
+
+[
+"porcao",
+"Calabresa Acebolada",
+"Calabresa na chapa com cebola.",
+25.90
+],
+
+[
+"porcao",
+"Anéis de Cebola",
+"Porção crocante com molho da casa.",
+18.90
+],
+
+
+/* BEBIDAS */
+
+[
+"bebida",
+"Coca-Cola Lata 350ml",
+"Refrigerante gelado.",
+6.00
+],
+
+[
+"bebida",
+"Coca-Cola Zero 350ml",
+"Refrigerante gelado sem açúcar.",
+6.00
+],
+
+[
+"bebida",
+"Guaraná Antarctica 350ml",
+"Refrigerante gelado.",
+6.00
+],
+
+[
+"bebida",
+"Fanta Laranja 350ml",
+"Refrigerante gelado.",
+6.00
+],
+
+[
+"bebida",
+"Sprite 350ml",
+"Refrigerante gelado.",
+6.00
+],
+
+[
+"bebida",
+"Água Mineral 500ml",
+"Com ou sem gás.",
+4.00
+],
+
+[
+"bebida",
+"Suco de Laranja 300ml",
+"Suco natural preparado na hora.",
+8.50
+],
+
+[
+"bebida",
+"Suco de Maracujá 300ml",
+"Suco natural e refrescante.",
+8.50
+],
+
+[
+"bebida",
+"H2OH! Limão 500ml",
+"Bebida leve e refrescante.",
+7.00
+],
+
+[
+"bebida",
+"Chá Gelado 300ml",
+"Chá gelado com limão.",
+7.50
+]
+
+];
+
+
+/* =========================
+   CARRINHO
+========================= */
+
+let cart = [];
+
+let cat = "all";
+
+
+/* =========================
+   FORMATA DINHEIRO
+========================= */
+
+function money(value){
+
+    return value.toLocaleString(
+        "pt-BR",
+        {
+            style:"currency",
+            currency:"BRL"
+        }
+    );
+
+}
+
+
+/* =========================
+   MOSTRAR PRODUTOS
+========================= */
+
+function render(){
+
+    const search =
+        document
+        .getElementById("search")
+        .value
+        .toLowerCase();
+
+
+    const list =
+        products
+        .map(
+            (p,i) => ({
+                p,
+                i
+            })
+        )
+        .filter(
+
+            x =>
+
+            (
+                cat === "all"
+                ||
+                x.p[0] === cat
+            )
+
+            &&
+
+            x.p[1]
+            .toLowerCase()
+            .includes(search)
+
+        );
+
+
+    document
+    .getElementById("grid")
+    .innerHTML =
+
+    list
+    .map(
+
+        x => `
+
+        <article class="card">
+
+
+            <img
+                src="${img[x.i]}"
+                alt="${x.p[1]}"
+            >
+
+
+            <div class="card-body">
+
+
+                <h3>
+
+                    ${x.p[1]}
+
+                </h3>
+
+
+                <div class="desc">
+
+                    ${x.p[2]}
+
+                </div>
+
+
+                <div class="price">
+
+                    ${money(x.p[3])}
+
+                </div>
+
+
+                <button
+                    class="add"
+                    onclick="add(${x.i})"
+                >
+
+                    + Adicionar
+
+                </button>
+
+
+            </div>
+
+
+        </article>
+
+        `
+
+    )
+    .join("");
+
+}
+
+
+/* =========================
+   ADICIONAR
+========================= */
+
+function add(index){
+
+    cart.push(
+        products[index]
+    );
+
+
+    updateCart();
+
+
+    document
+    .getElementById("cart")
+    .classList
+    .add("show");
+
+}
+
+
+/* =========================
+   ATUALIZAR CARRINHO
+========================= */
+
+function updateCart(){
+
+    document
+    .getElementById("count")
+    .textContent =
+    cart.length;
+
+
+    document
+    .getElementById("cartItems")
+    .innerHTML =
+
+    cart.length
+
+    ?
+
+    cart
+    .map(
+
+        p => `
+
+        <div class="cart-row">
+
+            <span>
+
+                ${p[1]}
+
+            </span>
+
+            <b>
+
+                ${money(p[3])}
+
+            </b>
+
+        </div>
+
+        `
+
+    )
+    .join("")
+
+    :
+
+    `
+
+    <div
+        style="
+        color:#777;
+        font-size:13px
+        "
+    >
+
+        Seu carrinho está vazio.
+
+    </div>
+
+    `;
+
+
+    const total =
+
+        cart.reduce(
+
+            (sum,p) =>
+
+            sum + p[3],
+
+            0
+
+        );
+
+
+    document
+    .getElementById("total")
+    .textContent =
+    money(total);
+
+}
+
+
+/* =========================
+   ABRIR CARRINHO
+========================= */
+
+function toggleCart(){
+
+    document
+    .getElementById("cart")
+    .classList
+    .toggle("show");
+
+}
+
+
+/* =========================
+   FILTRO
+========================= */
+
+function filterCat(
+    category,
+    button
+){
+
+    cat = category;
+
+
+    document
+    .querySelectorAll(
+        ".tabs button"
+    )
+    .forEach(
+
+        x =>
+        x.classList
+        .remove("active")
+
+    );
+
+
+    button
+    .classList
+    .add("active");
+
+
+    render();
+
+}
+
+
+/* =========================
+   WHATSAPP
+========================= */
+
+function checkout(){
+
+    if(
+        !cart.length
+    ){
+
+        alert(
+            "Adicione algum produto ao carrinho."
+        );
+
+        return;
+
+    }
+
+
+    const total =
+
+        cart.reduce(
+
+            (sum,p) =>
+
+            sum + p[3],
+
+            0
+
+        );
+
+
+    const text =
+
+        "Olá! Quero fazer um pedido na Pastelaria Jacaré Linha Verde:%0A%0A"
+
+        +
+
+        cart
+        .map(
+
+            p =>
+
+            `• ${p[1]} — ${money(p[3])}`
+
+        )
+        .join("%0A")
+
+        +
+
+        "%0A%0ATotal: "
+
+        +
+
+        money(total);
+
+
+    window.open(
+
+        "https://wa.me/5541984547718?text="
+        +
+        text,
+
+        "_blank"
+
+    );
+
+}
+
+
+/* =========================
+   BUSCA
+========================= */
+
+document
+.getElementById("search")
+.addEventListener(
+    "input",
+    render
+);
+
+
+/* =========================
+   INICIAR
+========================= */
+
+render();
+
+updateCart();
+
+</script>
+
+
+</body>
+
+</html>
